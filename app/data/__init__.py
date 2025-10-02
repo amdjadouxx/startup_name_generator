@@ -1,0 +1,1 @@
+# Fichier vide pour faire de data un package Python

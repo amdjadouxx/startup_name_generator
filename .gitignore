@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+app/__pycache__/
+services/__pycache__/
+core/__pycache__/
+api/__pycache__/
+data/__pycache__
+generators/__pycache__/
+models/__pycache__/
